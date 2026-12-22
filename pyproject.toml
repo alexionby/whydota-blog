@@ -1,0 +1,9 @@
+[project]
+name = "whydota-blog"
+version = "0.1.0"
+description = "Articles of the whydota.com blog and the code behind them"
+requires-python = ">=3.11"
+dependencies = ["httpx", "numpy"]
+
+[tool.uv]
+package = false

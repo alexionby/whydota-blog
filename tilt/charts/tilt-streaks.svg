@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 354" role="img" aria-label="Винрейт игры в зависимости от серии перед ней в той же сессии: 5+ поражений — 45,8%; 4 поражения — 47,5%; 3 поражения — 48,4%; 2 поражения — 48,9%; 1 поражение — 49,3%; первая игра — 50,0%; 1 победа — 50,6%; 2 победы — 51,2%; 3 победы — 52,1%; 4 победы — 52,8%; 5+ побед — 55,9%">
+<style>
+text { font: 13px system-ui, sans-serif; fill: #24292f; }
+.muted { fill: #57606a; }
+.grid { stroke: #d0d7de; stroke-width: 1; }
+.base { stroke: #8c959f; stroke-width: 1; }
+.loss { fill: #c04430; } .win { fill: #70b23e; } .none { fill: #8c959f; }
+@media (prefers-color-scheme: dark) {
+  text { fill: #e6edf3; } .muted { fill: #9198a1; } .grid { stroke: #3d444d; } .base { stroke: #9198a1; }
+}
+</style>
+<rect class="loss" x="110" y="4" width="12" height="12" rx="2"/><text x="128" y="15">после поражений</text><rect class="win" x="260" y="4" width="12" height="12" rx="2"/><text x="278" y="15">после побед</text>
+<line class="grid" x1="130.0" x2="130.0" y1="30" y2="322"/>
+<text class="muted" x="130.0" y="340" text-anchor="middle">44%</text>
+<line class="grid" x1="166.1" x2="166.1" y1="30" y2="322"/>
+<text class="muted" x="166.1" y="340" text-anchor="middle">46%</text>
+<line class="grid" x1="202.2" x2="202.2" y1="30" y2="322"/>
+<text class="muted" x="202.2" y="340" text-anchor="middle">48%</text>
+<line class="base" x1="238.3" x2="238.3" y1="30" y2="322"/>
+<text class="muted" x="238.3" y="340" text-anchor="middle">50%</text>
+<line class="grid" x1="274.3" x2="274.3" y1="30" y2="322"/>
+<text class="muted" x="274.3" y="340" text-anchor="middle">52%</text>
+<line class="grid" x1="310.4" x2="310.4" y1="30" y2="322"/>
+<text class="muted" x="310.4" y="340" text-anchor="middle">54%</text>
+<line class="grid" x1="346.5" x2="346.5" y1="30" y2="322"/>
+<text class="muted" x="346.5" y="340" text-anchor="middle">56%</text>
+<g><title>5+ поражений перед игрой: 45,8%, 4 520 игр</title>
+<text x="100" y="52.0" text-anchor="end">5+ поражений</text>
+<path class="loss" d="M238.3,40.0 H166.0 Q162.0,40.0 162.0,44.0 V50.0 Q162.0,54.0 166.0,54.0 H238.3 Z"/>
+<text x="156.0" y="52.0" text-anchor="end">45,8%</text></g>
+<g><title>4 поражения перед игрой: 47,5%, 7 840 игр</title>
+<text x="100" y="78.0" text-anchor="end">4 поражения</text>
+<path class="loss" d="M238.3,66.0 H196.3 Q192.3,66.0 192.3,70.0 V76.0 Q192.3,80.0 196.3,80.0 H238.3 Z"/>
+<text x="186.3" y="78.0" text-anchor="end">47,5%</text></g>
+<g><title>3 поражения перед игрой: 48,4%, 23 633 игры</title>
+<text x="100" y="104.0" text-anchor="end">3 поражения</text>
+<path class="loss" d="M238.3,92.0 H213.9 Q209.9,92.0 209.9,96.0 V102.0 Q209.9,106.0 213.9,106.0 H238.3 Z"/>
+<text x="203.9" y="104.0" text-anchor="end">48,4%</text></g>
+<g><title>2 поражения перед игрой: 48,9%, 74 647 игр</title>
+<text x="100" y="130.0" text-anchor="end">2 поражения</text>
+<path class="loss" d="M238.3,118.0 H222.0 Q218.0,118.0 218.0,122.0 V128.0 Q218.0,132.0 222.0,132.0 H238.3 Z"/>
+<text x="212.0" y="130.0" text-anchor="end">48,9%</text></g>
+<g><title>1 поражение перед игрой: 49,3%, 248 038 игр</title>
+<text x="100" y="156.0" text-anchor="end">1 поражение</text>
+<path class="loss" d="M238.3,144.0 H229.2 Q225.2,144.0 225.2,148.0 V154.0 Q225.2,158.0 229.2,158.0 H238.3 Z"/>
+<text x="219.2" y="156.0" text-anchor="end">49,3%</text></g>
+<g><title>первая игра сессии: 50,0%, 466 266 игр</title>
+<text x="100" y="182.0" text-anchor="end">первая игра</text>
+<circle class="none" cx="238.3" cy="177.0" r="4"/>
+<text x="248.3" y="182.0" text-anchor="start">50,0%</text></g>
+<g><title>1 победа перед игрой: 50,6%, 243 604 игры</title>
+<text x="100" y="208.0" text-anchor="end">1 победа</text>
+<path class="win" d="M238.3,196.0 H244.9 Q248.9,196.0 248.9,200.0 V206.0 Q248.9,210.0 244.9,210.0 H238.3 Z"/>
+<text x="254.9" y="208.0" text-anchor="start">50,6%</text></g>
+<g><title>2 победы перед игрой: 51,2%, 74 635 игр</title>
+<text x="100" y="234.0" text-anchor="end">2 победы</text>
+<path class="win" d="M238.3,222.0 H256.2 Q260.2,222.0 260.2,226.0 V232.0 Q260.2,236.0 256.2,236.0 H238.3 Z"/>
+<text x="266.2" y="234.0" text-anchor="start">51,2%</text></g>
+<g><title>3 победы перед игрой: 52,1%, 23 929 игр</title>
+<text x="100" y="260.0" text-anchor="end">3 победы</text>
+<path class="win" d="M238.3,248.0 H271.5 Q275.5,248.0 275.5,252.0 V258.0 Q275.5,262.0 271.5,262.0 H238.3 Z"/>
+<text x="281.5" y="260.0" text-anchor="start">52,1%</text></g>
+<g><title>4 победы перед игрой: 52,8%, 7 990 игр</title>
+<text x="100" y="286.0" text-anchor="end">4 победы</text>
+<path class="win" d="M238.3,274.0 H284.9 Q288.9,274.0 288.9,278.0 V284.0 Q288.9,288.0 284.9,288.0 H238.3 Z"/>
+<text x="294.9" y="286.0" text-anchor="start">52,8%</text></g>
+<g><title>5+ побед перед игрой: 55,9%, 4 508 игр</title>
+<text x="100" y="312.0" text-anchor="end">5+ побед</text>
+<path class="win" d="M238.3,300.0 H340.0 Q344.0,300.0 344.0,304.0 V310.0 Q344.0,314.0 340.0,314.0 H238.3 Z"/>
+<text x="350.0" y="312.0" text-anchor="start">55,9%</text></g>
+</svg>

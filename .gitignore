@@ -1,0 +1,4 @@
+# Raw data: the match histories and account ids of real players
+*/data/
+__pycache__/
+.venv/

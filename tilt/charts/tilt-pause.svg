@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-label="На сколько пунктов винрейт после поражения ниже, чем после победы, по паузе перед игрой: до 10 мин — 1,9; 10–20 мин — 2,2; 20–30 мин — 2,1; 30–60 мин — 0,8; 1–3 ч — 1,4; 3–12 ч — 0,2; 12–36 ч — 0,5; больше 36 ч — 0,1">
+<style>
+text { font: 13px system-ui, sans-serif; fill: #24292f; }
+.muted { fill: #57606a; }
+.grid { stroke: #d0d7de; stroke-width: 1; }
+.base { stroke: #8c959f; stroke-width: 1; }
+.loss { fill: #c04430; } .win { fill: #70b23e; } .none { fill: #8c959f; }
+@media (prefers-color-scheme: dark) {
+  text { fill: #e6edf3; } .muted { fill: #9198a1; } .grid { stroke: #3d444d; } .base { stroke: #9198a1; }
+}
+</style>
+<line class="base" x1="110.0" x2="110.0" y1="4" y2="218"/>
+<text class="muted" x="110.0" y="236" text-anchor="middle">0</text>
+<line class="grid" x1="214.8" x2="214.8" y1="4" y2="218"/>
+<text class="muted" x="214.8" y="236" text-anchor="middle">1</text>
+<line class="grid" x1="319.6" x2="319.6" y1="4" y2="218"/>
+<text class="muted" x="319.6" y="236" text-anchor="middle">2</text>
+<text class="muted" x="396" y="236" text-anchor="end">пункта</text>
+<g><title>Пауза до 10 мин: после поражения винрейт ниже, чем после победы, на 1,9 пункта; 384 972 игры</title>
+<text x="100" y="26.0" text-anchor="end">до 10 мин</text>
+<path class="loss" d="M110.0,14.0 H303.5 Q307.5,14.0 307.5,18.0 V24.0 Q307.5,28.0 303.5,28.0 H110.0 Z"/>
+<text x="313.5" y="26.0" text-anchor="start">1,9</text></g>
+<g><title>Пауза 10–20 мин: после поражения винрейт ниже, чем после победы, на 2,2 пункта; 191 826 игр</title>
+<text x="100" y="52.0" text-anchor="end">10–20 мин</text>
+<path class="loss" d="M110.0,40.0 H340.0 Q344.0,40.0 344.0,44.0 V50.0 Q344.0,54.0 340.0,54.0 H110.0 Z"/>
+<text x="350.0" y="52.0" text-anchor="start">2,2</text></g>
+<g><title>Пауза 20–30 мин: после поражения винрейт ниже, чем после победы, на 2,1 пункта; 60 327 игр</title>
+<text x="100" y="78.0" text-anchor="end">20–30 мин</text>
+<path class="loss" d="M110.0,66.0 H326.2 Q330.2,66.0 330.2,70.0 V76.0 Q330.2,80.0 326.2,80.0 H110.0 Z"/>
+<text x="336.2" y="78.0" text-anchor="start">2,1</text></g>
+<g><title>Пауза 30–60 мин: после поражения винрейт ниже, чем после победы, на 0,8 пункта; 76 184 игры</title>
+<text x="100" y="104.0" text-anchor="end">30–60 мин</text>
+<path class="loss" d="M110.0,92.0 H192.8 Q196.8,92.0 196.8,96.0 V102.0 Q196.8,106.0 192.8,106.0 H110.0 Z"/>
+<text x="202.8" y="104.0" text-anchor="start">0,8</text></g>
+<g><title>Пауза 1–3 ч: после поражения винрейт ниже, чем после победы, на 1,4 пункта; 104 223 игры</title>
+<text x="100" y="130.0" text-anchor="end">1–3 ч</text>
+<path class="loss" d="M110.0,118.0 H249.6 Q253.6,118.0 253.6,122.0 V128.0 Q253.6,132.0 249.6,132.0 H110.0 Z"/>
+<text x="259.6" y="130.0" text-anchor="start">1,4</text></g>
+<g><title>Пауза 3–12 ч: после поражения винрейт ниже, чем после победы, на 0,2 пункта; 110 077 игр</title>
+<text x="100" y="156.0" text-anchor="end">3–12 ч</text>
+<path class="loss" d="M110.0,144.0 H125.3 Q129.3,144.0 129.3,148.0 V154.0 Q129.3,158.0 125.3,158.0 H110.0 Z"/>
+<text x="135.3" y="156.0" text-anchor="start">0,2</text></g>
+<g><title>Пауза 12–36 ч: после поражения винрейт ниже, чем после победы, на 0,5 пункта; 182 659 игр</title>
+<text x="100" y="182.0" text-anchor="end">12–36 ч</text>
+<path class="loss" d="M110.0,170.0 H163.5 Q167.5,170.0 167.5,174.0 V180.0 Q167.5,184.0 163.5,184.0 H110.0 Z"/>
+<text x="173.5" y="182.0" text-anchor="start">0,5</text></g>
+<g><title>Пауза больше 36 ч: после поражения винрейт ниже, чем после победы, на 0,1 пункта; 68 884 игры</title>
+<text x="100" y="208.0" text-anchor="end">больше 36 ч</text>
+<path class="loss" d="M110.0,196.0 H121.5 Q125.5,196.0 125.5,200.0 V206.0 Q125.5,210.0 121.5,210.0 H110.0 Z"/>
+<text x="131.5" y="208.0" text-anchor="start">0,1</text></g>
+</svg>
